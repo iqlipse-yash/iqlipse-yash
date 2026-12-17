@@ -18,7 +18,7 @@ I am passionate about analyzing data, solving business problems and transforming
 
 ## Projects
 
-### E-commerce Business Health & Growth Analysis
+### ### [E-commerce Business Health & Growth Analysis](https://github.com/iqlipse-yash/Olist-Ecommerce-SQL-Analysis)
 - Analyzed the Brazilian Olist e-commerce dataset using MySQL.
 - Solved 25 business-oriented analytical questions.
 - Evaluated sales trends, customer retention, product categories, seller performance and delivery efficiency.
