@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**iqlipse-yash/iqlipse-yash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Yash Nama 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | Mathematics Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Mathematics graduate with professional experience in EdTech operations, data management and reporting.
+
+I am passionate about analyzing data, solving business problems and transforming raw data into meaningful insights that support decision-making.
+
+## Technical Skills
+
+| Tool | Skills |
+|---|---|
+| SQL | MySQL, Joins, CTEs, Subqueries, Window Functions |
+| Excel | Pivot Tables, Lookups, Data Cleaning, Reporting |
+| Power BI | Power Query, DAX, Data Modeling, Dashboards |
+| Python | Pandas, NumPy, Exploratory Data Analysis |
+
+## Projects
+
+### E-commerce Business Health & Growth Analysis
+- Analyzed the Brazilian Olist e-commerce dataset using MySQL.
+- Solved 25 business-oriented analytical questions.
+- Evaluated sales trends, customer retention, product categories, seller performance and delivery efficiency.
+- Generated actionable business insights and recommendations.
+- Applied joins, CTEs, views, aggregate and window functions.
+
+## Professional Experience
+
+- **eSaral Ventures — App Executive**
+  Data management, Excel reporting, quality checks and operational coordination.
+
+- **Chegg India — Mathematics Subject Expert**
+  Mathematical problem-solving and analytical reasoning.
+
+## Career Objective
+
+Seeking an entry-level Data Analyst role where I can apply my analytical and technical skills to solve real-world business problems.
+
